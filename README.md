@@ -51,5 +51,5 @@ npm run build
 This generates `main.js`. Copy `main.js`, `manifest.json`, and `styles.css` into your vault's plugins folder.
 
 ## License
-
+Create by whitewolf 
 [MIT](LICENSE)
