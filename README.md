@@ -52,4 +52,5 @@ This generates `main.js`. Copy `main.js`, `manifest.json`, and `styles.css` into
 
 ## License
 Create by whitewolf 
+</br>
 [MIT](LICENSE)
