@@ -1,4 +1,4 @@
-# Local LAN Sync
+# Local LAN Sync.
 
 Lightweight, **100% offline**, and **manual-only** vault synchronization over your local Wi-Fi/LAN network between desktop computers and mobile devices (Android, iOS, Windows, macOS, and Linux).
 
